@@ -1,0 +1,8 @@
+str1 = "up"
+str2 = "down"
+# using + 
+print('str1=str2=', str1+str2)
+
+
+
+
